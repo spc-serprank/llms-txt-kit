@@ -21,7 +21,7 @@ No API keys. No dependencies — just Python.
 ## Install
 
 ```bash
-git clone https://github.com/spc-serprank/llms-txt-kit.git
+git clone https://github.com/seoprocheck/llms-txt-kit.git
 cd llms-txt-kit
 ```
 
@@ -67,4 +67,4 @@ AI assistants increasingly look for `llms.txt` to decide what a site is and whic
 
 ## License
 
-MIT © [SEO Pro Check](https://seoprocheck.com) · built by [@spc-serprank](https://github.com/spc-serprank).
+MIT © [SEO Pro Check](https://seoprocheck.com) · built by [@seoprocheck](https://github.com/seoprocheck).

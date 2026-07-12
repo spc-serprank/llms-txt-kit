@@ -19,7 +19,7 @@ Usage:
     python3 llms_txt.py validate ./llms.txt --json
     python3 llms_txt.py generate example.com --limit 40 > llms.txt
 
-MIT License. https://github.com/spc-serprank/llms-txt-kit
+MIT License. https://github.com/seoprocheck/llms-txt-kit
 """
 from __future__ import annotations
 
@@ -35,7 +35,7 @@ from urllib.error import URLError, HTTPError
 
 __version__ = "1.0.0"
 
-UA = f"llms-txt-kit/{__version__} (+https://github.com/spc-serprank/llms-txt-kit)"
+UA = f"llms-txt-kit/{__version__} (+https://github.com/seoprocheck/llms-txt-kit)"
 LINK_RE = re.compile(r"^\s*[-*]\s*\[([^\]]+)\]\(([^)]+)\)\s*(?::\s*(.*))?$")
 
 
